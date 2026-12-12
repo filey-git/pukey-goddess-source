@@ -1,5 +1,5 @@
 <p align="center">
-  <img src=".assets/pukey_logo.png" width="200" height="200">
+  <img src=".assets/pukey_logo.png" width="512" height="128">
 </p>
 
 <div align="center">
